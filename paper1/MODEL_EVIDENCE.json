@@ -1,0 +1,134 @@
+{
+  "scope": "Historical archive citations and scalar metrics; checkpoint files, banks and private canonical inputs are distributed separately under existing access.",
+  "archive_root": "restored_kaggle_375939771",
+  "governing_draft_sha256": "d08bcf1a845980b175466e718b51f85f00a98d660b51b06d5580b2738a0180ce",
+  "dataset": "news",
+  "seed": 0,
+  "notebook": {
+    "restored_path": "recipe/kernel/disb_rossmann_news_seed0.ipynb",
+    "sha256": "6fb9f72f020eefd1f268d8ca6bc1f1a18bd1cd0fee3520dc3d91c03d4ab5efe4",
+    "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kernel/disb_rossmann_news_seed0.ipynb",
+    "kaggle_execution": "https://www.kaggle.com/code/perperper/disb-rossmann-news-seed-0?scriptVersionId=375939771"
+  },
+  "executed_driver_sha256": "4411858cda97053d3443b35abb00b9aa89823d32138b37b7d088fb426dcff598",
+  "candidate_sha256": "d89402680edcaa3576a7d7f03072279448e267f2d7cdce358e991355eb57e1ef",
+  "archived_request": {
+    "restored_path": "news/static_ft/seed_0/REQUEST.json",
+    "sha256": "9f45dfb323a97cee6ff132ae2d2f5e05b66bd8e6edf87d3230f1cbdd546b59a6",
+    "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/disb_rossmann_news_training/runs/news/static_ft/seed_0/REQUEST.json"
+  },
+  "archived_checkpoint_receipt": {
+    "restored_path": "evidence/kaggle/NEWS_RECOVERY_VERIFICATION.json",
+    "sha256": "69be9e6305c482a6f0887acd602f69ad4e206dea3d8a972c1451b0fee4639232",
+    "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/NEWS_RECOVERY_VERIFICATION.json"
+  },
+  "last_committed_cycle": 9,
+  "configured_last_cycle": 10,
+  "committed_updates": 45000,
+  "planned_updates": 50000,
+  "purpose": "convergence_only",
+  "training_runtime": {
+    "cpu": "x86_64",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "python": "3.13.16",
+    "sklearn": "1.6.1",
+    "torch": "2.11.0+cu130"
+  },
+  "train_rows": 35679,
+  "heldout_test_rows": 3965,
+  "cycle9_checkpoints": {
+    "forward": {
+      "restored_path": "news/static_ft/seed_0/training/checkpoints/forward_9.pt",
+      "sha256": "eeaa2cf0db88e25e84e73ad8b6849020aea5e546d9772fef33a1f376b205b23a",
+      "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/disb_rossmann_news_training/runs/news/static_ft/seed_0/training/checkpoints/forward_9.pt"
+    },
+    "backward": {
+      "restored_path": "news/static_ft/seed_0/training/checkpoints/backward_9.pt",
+      "sha256": "a97a34f7d46bcde50458b8d58e921ac6c56dce6bbc284b174fa8a8ef1dac0103",
+      "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/disb_rossmann_news_training/runs/news/static_ft/seed_0/training/checkpoints/backward_9.pt"
+    },
+    "state": {
+      "restored_path": "news/static_ft/seed_0/training/checkpoints/state_9.pt",
+      "sha256": "703b9b4aa4edad934a20eb987aa51261dcae845fdf86a16604dbeb2098a483f6",
+      "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/disb_rossmann_news_training/runs/news/static_ft/seed_0/training/checkpoints/state_9.pt"
+    }
+  },
+  "original_decoded_proof": {
+    "restored_path": "news/static_ft/seed_0/cycles/cycle_09/DECODED_PROOF.json",
+    "sha256": "ede6bffef235620199d0380aee9774c2ff370b5c4723cfd97c5487d3f6a57daa",
+    "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/disb_rossmann_news_training/runs/news/static_ft/seed_0/cycles/cycle_09/DECODED_PROOF.json"
+  },
+  "cycle9_readouts": {
+    "continuous_mean_categorical_sample": {
+      "bank": {
+        "restored_path": "news/static_ft/seed_0/cycles/cycle_09/continuous_mean_categorical_sample.parquet",
+        "sha256": "043073ba9e54970ef1d5c393e7ed2c01f878cc4314109f13ec82fe1ad4749fa8",
+        "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/disb_rossmann_news_training/runs/news/static_ft/seed_0/cycles/cycle_09/continuous_mean_categorical_sample.parquet"
+      },
+      "decoded_bank_logical_sha256": "22fb77d749ed9e065df517e7674172119cae6b25dfa07646250f745acf0288fe",
+      "local_replay_receipt": {
+        "restored_path": "evaluation_replay/news/continuous_mean_categorical_sample.json",
+        "sha256": "7de49bfcbe1b607a3d1127e1f13ef4fe5f76c8d42a24714d60897db5d98547b4"
+      },
+      "decoded_train_logical_sha256": "a8130d52eaaebee631645ed08531642c0266faa56a05d6007400739007c0b60f",
+      "decoded_test_logical_sha256": "b07b8934f7460a1ae8dae01fd5c0056f08d2f177f5cc921d00c45d1b091f67ca",
+      "decoder_source_sha256": "e852f5e63b2ee477bc1e12398d93d0f217e6b55acd7043ab9235fcc655c21ae0",
+      "reconstructed_fitted_codec_sha256": "6ca080e1bb5615b56a5bd7fa205114f7e59d725e970d132a29d973cb63d6e16e",
+      "known_decoder_roundtrip_train_rows": 114,
+      "mean_numeric_KS": 0.014219788281256664,
+      "mean_categorical_TV": 0.013705541074581676,
+      "archived_metric_receipts": {
+        "alpha": "d30963fa266fa57e6e55b15095d38d4cb5bbf817362bce112d950c34fac8ff69",
+        "alpha_legacy": "ac288921b7d7bcb635291166bb6648e866bd7b864e50dcbaacce5f6bfd59db72",
+        "c2st": "fc68c92d8de92376c3a765108929a398b89b58da5d73edfb6d9d284456cae8c0",
+        "legacy_density": "4bb6976eb50d401afe8aac0ecf696e3c8f1f12f366011231218b5b2f7fd484a4",
+        "mi_all": "94afc208650bbf7d800715d18da6251815f70d6f56fab9204ad3aea9bf913462",
+        "mi_l1": "b55bcbdfe2108524630be621a300861acf2f5d082425553e20bb9f4b2a49779f",
+        "mle": "f66bcb6650e2abd71a54cb612274577dda699c1db7070a225dd3ec0b67d0eeb6",
+        "quality_report": "c31e0d4f763088e9bc0214273d59108928d0b20537a01e67cca5538c9647d4af",
+        "quantile_dcr": "6ad5f0d71066d76523cb103ec86d8a9108261296d371e802d666f160c953255e",
+        "wnmis_bins": "51620a71b8984bb7182b202aa1c25e34cb2b86073ff04dd283e274d33c233858"
+      },
+      "archived_LR_detector_AUC": 0.5122,
+      "archived_XGB_detector_AUC": 0.7751,
+      "archived_XGB_utility_RMSE": 0.8182613253593445
+    },
+    "noise_on": {
+      "bank": {
+        "restored_path": "news/static_ft/seed_0/cycles/cycle_09/noise_on.parquet",
+        "sha256": "3b0bcd407f06787f8b65123279b3b551dd15a750cbcb2fe8f9568adb9b7e7e0c",
+        "original_archive_path": "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/rossmann_news_seed0/kaggle_v1_readback/disb_rossmann_news_training/runs/news/static_ft/seed_0/cycles/cycle_09/noise_on.parquet"
+      },
+      "decoded_bank_logical_sha256": "4e309ee3bab8efd8b102eff091d452661d90ba0d13ebc1a5cdf7a91f0f37f34e",
+      "local_replay_receipt": {
+        "restored_path": "evaluation_replay/news/noise_on.json",
+        "sha256": "f8d83463e6fe5277aad0dcfca6149f19e9f4f41a7de9b56e537317ec49578f7f"
+      },
+      "decoded_train_logical_sha256": "a8130d52eaaebee631645ed08531642c0266faa56a05d6007400739007c0b60f",
+      "decoded_test_logical_sha256": "b07b8934f7460a1ae8dae01fd5c0056f08d2f177f5cc921d00c45d1b091f67ca",
+      "decoder_source_sha256": "e852f5e63b2ee477bc1e12398d93d0f217e6b55acd7043ab9235fcc655c21ae0",
+      "reconstructed_fitted_codec_sha256": "6ca080e1bb5615b56a5bd7fa205114f7e59d725e970d132a29d973cb63d6e16e",
+      "known_decoder_roundtrip_train_rows": 114,
+      "mean_numeric_KS": 0.01405649651420822,
+      "mean_categorical_TV": 0.013705541074581676,
+      "archived_metric_receipts": {
+        "alpha": "2348188ca5011712072d99cbaad85d8202511860c8cff8781c475eaea3c8874b",
+        "alpha_legacy": "154c94ced6559471573b1cb7a7fabb3b5f7985908fc41afe3f85f6adfd71dd19",
+        "c2st": "2e75d61525257f6e7c2d0cd300336025249dc1331a5aabf5a7a7f06aaaa2cd73",
+        "legacy_density": "622868b49d5c84c12a298811f2ff97de2ea867605f18ebe678d61c692543595d",
+        "mi_all": "9ea88e2c49348d78288de06648948975e0e99121e4a37d64656174e514efac7c",
+        "mi_l1": "d1af288ccc3d9113996578c212eb93b0cb3b9b3e333a29198197bcac2144f19a",
+        "mle": "f90e44cb77b2aa7a46c9a3ca910f0b16612e76af57a37254babd5b5de986e92f",
+        "quality_report": "175f02b4666e70ed3f0810217fe8072b4dffbf8786ba274b0b76872f43d6b392",
+        "quantile_dcr": "a7f780a5e68229ab76868b4f45403318dcc2f2857e5fb500008c43781588704b",
+        "wnmis_bins": "54017d3e4fdf0b716da433b74d86e22035423f1e0f3e28ba790d7a6e1636c5f3"
+      },
+      "archived_LR_detector_AUC": 0.5141,
+      "archived_XGB_detector_AUC": 0.7885,
+      "archived_XGB_utility_RMSE": 0.8545310497283936
+    }
+  }
+}

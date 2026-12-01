@@ -1,0 +1,17 @@
+{
+  "paper1-b300-tabpc-scaled-authorized-inputs.tar.gz.b64": {
+    "original_archive_name": "paper1-b300-tabpc-scaled-authorized-inputs.tar.gz",
+    "archive_sha256": "cfca79cc6b68b267e99220cce90d5e7732ee0035e5932c7d1f34c70f8e554be7",
+    "transport_sha256": "94bf2c7d0f9d8f5cdf5f3927e0b10061ca9dbbd94eddbee621bfdef156b7ba33"
+  },
+  "disb_seed0_cycle_inputs.zip.b64": {
+    "original_archive_name": "disb_seed0_cycle_inputs.zip",
+    "archive_sha256": "453247f836c47f1b8c6977da9df5061ec754fd9c25dce8a108c92b20ed21e8cc",
+    "transport_sha256": "1d08a8dc0b633e89366417303f323492906921d9ece7ed6abfc7bb70d5667e8e"
+  },
+  "disb_rossmann_news_seed0_inputs.zip.b64": {
+    "original_archive_name": "disb_rossmann_news_seed0_inputs.zip",
+    "archive_sha256": "4f62d00373d6eedd7f7a465bf59757c80b210800a5ce1652e1fd735ad11b5a01",
+    "transport_sha256": "473f14b2842a9b656da98ad761f12c6cd7d8f1248d17e8fa484de70b66bb101a"
+  }
+}

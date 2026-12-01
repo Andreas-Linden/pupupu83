@@ -1,0 +1,5 @@
+# Use a PyTorch CUDA build that supports sm_75. The historical Torch was 2.11.0+cu130.
+numpy==2.1.3
+pandas==2.3.3
+scikit-learn==1.6.1
+pyarrow==24.0.0

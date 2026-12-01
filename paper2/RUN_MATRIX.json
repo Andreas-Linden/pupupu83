@@ -1,0 +1,292 @@
+{
+  "seed": 0,
+  "pairs": 11,
+  "single_runs": 1,
+  "interpretation": "50,000 main updates per fit over ten cycles; separate historical fresh Day-0 budget unchanged",
+  "notebook_sha256": {
+    "portable/notebook/disb-historical-100k-pairs.ipynb": "f4d4f85c7d8c1883a6efc1901d7f90aa0e476b67d76942dc6b733cfa42c72cca",
+    "rossmann/notebook/disb-rossmann-w61-historical-100k.ipynb": "4c3f2bfdf282efa347865983d52e41bb8e950fce64df3779325642c1f8e62d46"
+  },
+  "sessions": [
+    {
+      "dataset": "rossmann_w61",
+      "model": "window_axial",
+      "conditioning": "unconditional",
+      "native_runner": true,
+      "width": 96,
+      "ffn": 360,
+      "layers": 4,
+      "heads": 4,
+      "parameters_per_main_network": 834673,
+      "batch": 64,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "main_optimizer_updates": 50000,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ]
+    },
+    {
+      "dataset": "rossmann_w61",
+      "model": "seq_ft",
+      "conditioning": "historical shared calendar",
+      "native_runner": true,
+      "width": 96,
+      "ffn": 176,
+      "layers": 4,
+      "heads": 4,
+      "parameters_per_main_network": 848874,
+      "batch": 256,
+      "proposed_lag": 7,
+      "ema_decay": 0.999,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "main_optimizer_updates": 50000,
+      "laws": [
+        "not_applicable"
+      ],
+      "frozen_day0_sha256": "5701adec5dfccf15dd82807909b6679e84c9514b1e3f1f89abda52d019495a0c"
+    },
+    {
+      "dataset": "airbnb",
+      "model": "window_axial",
+      "window": 50,
+      "width": 96,
+      "ffn": 360,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": null,
+      "parameters_per_main_network": 894602,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": false
+    },
+    {
+      "dataset": "airbnb",
+      "model": "seq_ft",
+      "window": 50,
+      "width": 96,
+      "ffn": 176,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": 2,
+      "parameters_per_main_network": 891530,
+      "main_optimizer_updates": 50000,
+      "batch": 256,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": true
+    },
+    {
+      "dataset": "metro_w24",
+      "model": "window_axial",
+      "window": 24,
+      "width": 96,
+      "ffn": 360,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": null,
+      "parameters_per_main_network": 870968,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": false
+    },
+    {
+      "dataset": "metro_w24",
+      "model": "seq_ft",
+      "window": 24,
+      "width": 96,
+      "ffn": 176,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": 4,
+      "parameters_per_main_network": 870584,
+      "main_optimizer_updates": 50000,
+      "batch": 256,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": true
+    },
+    {
+      "dataset": "energy_w24",
+      "model": "window_axial",
+      "window": 24,
+      "width": 96,
+      "ffn": 248,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": null,
+      "parameters_per_main_network": 850876,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": false
+    },
+    {
+      "dataset": "energy_w24",
+      "model": "seq_ft",
+      "window": 24,
+      "width": 96,
+      "ffn": 104,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": 2,
+      "parameters_per_main_network": 853388,
+      "main_optimizer_updates": 50000,
+      "batch": 256,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": true
+    },
+    {
+      "dataset": "etth1_w24",
+      "model": "window_axial",
+      "window": 24,
+      "width": 96,
+      "ffn": 360,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": null,
+      "parameters_per_main_network": 864407,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": false
+    },
+    {
+      "dataset": "etth1_w24",
+      "model": "seq_ft",
+      "window": 24,
+      "width": 96,
+      "ffn": 176,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": 9,
+      "parameters_per_main_network": 864503,
+      "main_optimizer_updates": 50000,
+      "batch": 256,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": true
+    },
+    {
+      "dataset": "bike_w7",
+      "model": "window_axial",
+      "window": 7,
+      "width": 80,
+      "ffn": 64,
+      "layers": 3,
+      "heads": 4,
+      "proposed_lag": null,
+      "parameters_per_main_network": 349905,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 128,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": false
+    },
+    {
+      "dataset": "bike_w7",
+      "model": "seq_ft",
+      "window": 7,
+      "width": 72,
+      "ffn": 64,
+      "layers": 3,
+      "heads": 4,
+      "proposed_lag": 2,
+      "parameters_per_main_network": 349561,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 128,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "laws": [
+        "historical",
+        "exact_step_matched"
+      ],
+      "fresh_day0": true
+    }
+  ],
+  "train_rows": {
+    "rossmann_w61": 54412,
+    "airbnb": 154655,
+    "metro_w24": 38556,
+    "energy_w24": 15788,
+    "etth1_w24": 13936,
+    "bike_w7": 576
+  }
+}

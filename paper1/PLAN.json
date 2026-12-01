@@ -1,0 +1,129 @@
+{
+  "governing_draft_sha256": "d08bcf1a845980b175466e718b51f85f00a98d660b51b06d5580b2738a0180ce",
+  "authorized_input_sha256": "cfca79cc6b68b267e99220cce90d5e7732ee0035e5932c7d1f34c70f8e554be7",
+  "historical_candidate_sha256": "d89402680edcaa3576a7d7f03072279448e267f2d7cdce358e991355eb57e1ef",
+  "historical_news_inputs": {
+    "info.json": "4d03d39f7f1ddaa73072bd13fd12639d7a5c5411163cf1702805341ea5093164",
+    "test.csv": "a208d2c429cdf93b4f7f250f9d2021bf7f4242d8091dabd562b4ee9d256dead4",
+    "train.csv": "7e074743e6a5ada6dd6f73a42851c3279eef6da90d729aa246448263c7eb5738"
+  },
+  "historical_execution": 375939771,
+  "seeds": [
+    0
+  ],
+  "shared_solver_config": {
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-08,
+    "alpha": 1.0,
+    "assignment_mode": "nier",
+    "batch_size": 1024,
+    "categorical_embedding_max_dim": 64,
+    "categorical_embedding_min_dim": 16,
+    "cycles": 10,
+    "depth": 4,
+    "device": "cuda",
+    "dropout": 0.0,
+    "full_objective_diagnostic_every_steps": 250,
+    "generation_seed_offset": 1000003,
+    "gradient_clip_norm": 1.0,
+    "intervals_per_step": 8,
+    "learning_rate": 0.0003,
+    "loss_log_every_steps": 100,
+    "matching_seed": 0,
+    "max_projector_workspace_gib": 8.0,
+    "n_generate": null,
+    "projection_block_size": 4096,
+    "recoupling_cost_mode": "normalized_endpoint_kl_sinkhorn_plan",
+    "recoupling_proposal_weight": 0.0,
+    "reference_probability_floor": 1e-12,
+    "sigma": 0.1,
+    "sinkhorn_iterations": 1000,
+    "sinkhorn_regularization": 0.1,
+    "sinkhorn_tolerance": 1e-09,
+    "steps_per_direction": 2500,
+    "time_embedding_dim": 64,
+    "transitions": 16,
+    "transitions_per_step": 4,
+    "weight_decay": 0.0001,
+    "width": 128
+  },
+  "paper_options": {
+    "correction": "nier",
+    "network_profile": "static_ft_128_4",
+    "training_time_domain": "grid",
+    "training_time_sampling": "one_time_per_endpoint_pair"
+  },
+  "architectures": {
+    "news": {
+      "d_model": 128,
+      "depth": 4,
+      "heads": 4,
+      "ffn_width": 512
+    },
+    "diabetes": {
+      "d_model": 144,
+      "depth": 6,
+      "heads": 4,
+      "ffn_width": 576
+    },
+    "beijing": {
+      "d_model": 128,
+      "depth": 4,
+      "heads": 4,
+      "ffn_width": 512
+    },
+    "adult": {
+      "d_model": 128,
+      "depth": 4,
+      "heads": 4,
+      "ffn_width": 512
+    },
+    "default": {
+      "d_model": 128,
+      "depth": 4,
+      "heads": 4,
+      "ffn_width": 512
+    },
+    "magic": {
+      "d_model": 96,
+      "depth": 4,
+      "heads": 4,
+      "ffn_width": 384
+    },
+    "shoppers": {
+      "d_model": 128,
+      "depth": 4,
+      "heads": 4,
+      "ffn_width": 512
+    }
+  },
+  "prepared_source_manifest_sha256": "23a95a4f20c834d77c10665941291a281caff62bdd709c50e550382cc380fc66",
+  "historical_training_library_versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1"
+  },
+  "parameters_per_direction": {
+    "news": 1486061,
+    "adult": 1304538,
+    "beijing": 1300042,
+    "default": 1341147,
+    "diabetes": 3023656,
+    "magic": 738796,
+    "shoppers": 1317510
+  },
+  "train_rows": {
+    "news": 35679,
+    "diabetes": 61059,
+    "beijing": 37581,
+    "adult": 32561,
+    "default": 27000,
+    "magic": 17117,
+    "shoppers": 11097
+  },
+  "recoupling_arms": {
+    "historical": "normalized_endpoint_kl_sinkhorn_plan",
+    "exact_step_matched": "exact_step_matched"
+  }
+}
