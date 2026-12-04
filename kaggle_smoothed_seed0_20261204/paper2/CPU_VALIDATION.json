@@ -1,0 +1,217 @@
+{
+  "portable_workspace_sha256": "b3d0171ed15acbb926da4b8a0976eeed800bb52354dcf2b00e51a46dc7e52f5e",
+  "production": false,
+  "fixture_conditions": "One main cycle and one update per direction, SeqFT additionally one Day-0 cycle with one update per direction. Up to four TEST paths per readout; fixture scoring status only.",
+  "runs": [
+    {
+      "fixture_only": true,
+      "model": "seq_ft",
+      "dataset": "airbnb",
+      "committed_phases": 3,
+      "interrupted_attempts": [],
+      "completed_projection_phases": [
+        0,
+        1
+      ],
+      "pilot_status": "unreached",
+      "training_status": "fixture_complete",
+      "complete": {
+        "checkpoint_sha256": "a3d3211a4c96616f23933635583198d6d0345cb9345996aac56b10455fddd914",
+        "seed": 0,
+        "dataset": "airbnb",
+        "model": "seq_ft",
+        "device": "cpu",
+        "input_identity": "a6ea270192b0568dfc5dc1905003209e66bdb694f20148b22ba502dc27c8eadf",
+        "data_provenance_sha256": "5ce936aa71c57567129287252746f286fd63f9fb66ac1f6473f87928f0136c0f",
+        "steps": 1,
+        "day0_steps": 2,
+        "parameters": {
+          "forward": 18706,
+          "day0_forward": 18690,
+          "day0_backward": 18690
+        },
+        "seconds": 0.9237431240035221,
+        "fixture_only": true
+      },
+      "numerics_sha256": "7ff038b83f78ab63057f4b2af3760b8bbd902e50829b4a0b169a7958e2900b85",
+      "projection_summaries": [
+        {
+          "complete": true,
+          "nontrivial_blocks": 1,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 320,
+          "max_relative_marginal_residual": 5.104264788613477e-10,
+          "min_selected_q": 0.0019594609741653713,
+          "fixed_singleton_blocks": 0
+        },
+        {
+          "complete": true,
+          "nontrivial_blocks": 1,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 320,
+          "max_relative_marginal_residual": 6.158404897149694e-10,
+          "min_selected_q": 0.0018530391011919293,
+          "fixed_singleton_blocks": 0
+        }
+      ],
+      "actual_fixture_generation_count": 4
+    },
+    {
+      "fixture_only": true,
+      "model": "window_axial",
+      "dataset": "airbnb",
+      "committed_phases": 2,
+      "interrupted_attempts": [],
+      "completed_projection_phases": [
+        0,
+        1
+      ],
+      "pilot_status": "unreached",
+      "training_status": "fixture_complete",
+      "complete": {
+        "checkpoint_sha256": "c59861736c29bca91db1bd06bcdc7c61a9b9e8ca31ddd4fdb3bdb1718ecdc0a2",
+        "seed": 0,
+        "dataset": "airbnb",
+        "model": "window_axial",
+        "device": "cpu",
+        "input_identity": "f338468508379ae0f01d85f14bb420642c91b073e4be79ed2ac9ea9f565b6b15",
+        "data_provenance_sha256": "5ce936aa71c57567129287252746f286fd63f9fb66ac1f6473f87928f0136c0f",
+        "steps": 2,
+        "day0_steps": 0,
+        "parameters": {
+          "forward": 15522,
+          "backward": 15522
+        },
+        "seconds": 1.0438160839257762,
+        "fixture_only": true
+      },
+      "numerics_sha256": "db23d6baa69bd9a03e9a9fca7e457b2f18cb9184258ba6158b6e37b4d96b2e7d",
+      "projection_summaries": [
+        {
+          "complete": true,
+          "nontrivial_blocks": 0,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 0,
+          "max_relative_marginal_residual": 0.0,
+          "min_selected_q": null,
+          "fixed_singleton_blocks": 8
+        },
+        {
+          "complete": true,
+          "nontrivial_blocks": 0,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 0,
+          "max_relative_marginal_residual": 0.0,
+          "min_selected_q": null,
+          "fixed_singleton_blocks": 8
+        }
+      ],
+      "actual_fixture_generation_count": 4
+    },
+    {
+      "fixture_only": true,
+      "model": "seq_ft",
+      "dataset": "metro_w24",
+      "committed_phases": 3,
+      "interrupted_attempts": [],
+      "completed_projection_phases": [
+        0,
+        1
+      ],
+      "pilot_status": "unreached",
+      "training_status": "fixture_complete",
+      "complete": {
+        "checkpoint_sha256": "b8acdda531deb94b4b851da6bf8031c7e56fb9050002bce05b1664d61694ac31",
+        "seed": 0,
+        "dataset": "metro_w24",
+        "model": "seq_ft",
+        "device": "cpu",
+        "input_identity": "6a54bf0d27b294743916b14d8b4bc7c3a8362ae7921087881f0c943c0973f003",
+        "data_provenance_sha256": "c0a5c1a43fc6e50b8382a9c76922792c42e005ead32451b88cbdd96885d6396c",
+        "steps": 1,
+        "day0_steps": 2,
+        "parameters": {
+          "forward": 15120,
+          "day0_forward": 15072,
+          "day0_backward": 15072
+        },
+        "seconds": 0.647549123968929,
+        "fixture_only": true
+      },
+      "numerics_sha256": "2bdf6973527c99ea520259555c2dc449adb937792001266ae4598b9a3493daa4",
+      "projection_summaries": [
+        {
+          "complete": true,
+          "nontrivial_blocks": 1,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 384,
+          "max_relative_marginal_residual": 4.225138017233121e-10,
+          "min_selected_q": 0.00506936387325588,
+          "fixed_singleton_blocks": 0
+        },
+        {
+          "complete": true,
+          "nontrivial_blocks": 1,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 384,
+          "max_relative_marginal_residual": 2.682749578042376e-10,
+          "min_selected_q": 0.006289196122241648,
+          "fixed_singleton_blocks": 0
+        }
+      ],
+      "actual_fixture_generation_count": 4
+    },
+    {
+      "fixture_only": true,
+      "model": "window_axial",
+      "dataset": "metro_w24",
+      "committed_phases": 2,
+      "interrupted_attempts": [],
+      "completed_projection_phases": [
+        0,
+        1
+      ],
+      "pilot_status": "unreached",
+      "training_status": "fixture_complete",
+      "complete": {
+        "checkpoint_sha256": "2ac1d61695979d6a206c99518e6281dc9ecd57b9b81a2c6e413b263ed48d55c3",
+        "seed": 0,
+        "dataset": "metro_w24",
+        "model": "window_axial",
+        "device": "cpu",
+        "input_identity": "b79a6e0028605edf172484affc80045fc988a4d31d30787b80adf7375bd2aa8f",
+        "data_provenance_sha256": "c0a5c1a43fc6e50b8382a9c76922792c42e005ead32451b88cbdd96885d6396c",
+        "steps": 2,
+        "day0_steps": 0,
+        "parameters": {
+          "forward": 11488,
+          "backward": 11488
+        },
+        "seconds": 0.7662465000757948,
+        "fixture_only": true
+      },
+      "numerics_sha256": "35c6dc7d34e11367f932ce9619393f753c1aa1083faf2fb519156f8c2f79ae1c",
+      "projection_summaries": [
+        {
+          "complete": true,
+          "nontrivial_blocks": 1,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 9216,
+          "max_relative_marginal_residual": 4.685385412983578e-11,
+          "min_selected_q": 0.005457418899787099,
+          "fixed_singleton_blocks": 0
+        },
+        {
+          "complete": true,
+          "nontrivial_blocks": 1,
+          "selected_raw_zeros": 0,
+          "selected_categorical_terms": 9216,
+          "max_relative_marginal_residual": 2.565114787245193e-11,
+          "min_selected_q": 0.003503091137660177,
+          "fixed_singleton_blocks": 0
+        }
+      ],
+      "actual_fixture_generation_count": 4
+    }
+  ]
+}

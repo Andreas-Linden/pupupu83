@@ -1,0 +1,240 @@
+{
+  "metro_w24/window_axial": {
+    "old_index": 8,
+    "target_phase": 0,
+    "target_cycle": 1,
+    "target_direction": "forward",
+    "config": {
+      "width": 96,
+      "hidden": 360,
+      "layers": 4,
+      "heads": 4,
+      "dropout": 0.0,
+      "sigma": 0.25,
+      "cycles": 10,
+      "steps": 2500,
+      "batch": 64,
+      "block": 256,
+      "checkpoint_cycles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cuda_amp": false
+    },
+    "generation_count": 200,
+    "lag": 2,
+    "raw_config_sha256": "516376b9a4fc464444f0d91af8612923f45926b7f63e1d1bc436bca6c0e218ea",
+    "raw_log_sha256": "6b7fa6309668d5f1bf4d358f6e99404dc824484461ca6d88ab43ab1693e1d412",
+    "raw_error": "FloatingPointError: A candidate has zero terminal probability",
+    "raw_source_seal": "f57acecd91ccc32bf4550d6220b97d76d3b7027b232a859a99b9cc8c3a829fb6",
+    "original_accelerator": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "torch": "2.11.0+cu130",
+      "cuda": "13.0",
+      "versions": {
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "pyarrow": "23.0.1",
+        "xgboost": "3.4.1",
+        "catboost": "1.2.10"
+      }
+    }
+  },
+  "metro_w24/seq_ft": {
+    "old_index": 10,
+    "target_phase": 4,
+    "target_cycle": 3,
+    "target_direction": "day0_forward",
+    "config": {
+      "width": 96,
+      "hidden": 176,
+      "layers": 4,
+      "heads": 4,
+      "dropout": 0.0,
+      "sigma": 0.25,
+      "cycles": 10,
+      "steps": 5000,
+      "seq_warmup": 500,
+      "batch": 256,
+      "block": 256,
+      "checkpoint_cycles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "day0": {
+        "width": 64,
+        "hidden": 128,
+        "layers": 2,
+        "cycles": 10,
+        "steps": 1000,
+        "batch": 128
+      },
+      "cuda_amp": false
+    },
+    "generation_count": 200,
+    "lag": 4,
+    "raw_config_sha256": "4b40129e811d1283d8fc14c67649fcff742f83aa4f42a821fbc1d5d4842fd6c2",
+    "raw_log_sha256": "a367e9ad8a2e8ef79ccfee82c421ce7dfb434773315b31fbb4a3ec6713a8a7f1",
+    "raw_error": "FloatingPointError: A candidate has zero terminal probability",
+    "raw_source_seal": "f57acecd91ccc32bf4550d6220b97d76d3b7027b232a859a99b9cc8c3a829fb6",
+    "original_accelerator": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "torch": "2.11.0+cu130",
+      "cuda": "13.0",
+      "versions": {
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "pyarrow": "23.0.1",
+        "xgboost": "3.4.1",
+        "catboost": "1.2.10"
+      }
+    }
+  },
+  "airbnb/window_axial": {
+    "old_index": 4,
+    "target_phase": 0,
+    "target_cycle": 1,
+    "target_direction": "forward",
+    "config": {
+      "width": 96,
+      "hidden": 360,
+      "layers": 4,
+      "heads": 4,
+      "dropout": 0.0,
+      "sigma": 0.25,
+      "cycles": 10,
+      "steps": 2500,
+      "batch": 64,
+      "block": 256,
+      "checkpoint_cycles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cuda_amp": false
+    },
+    "generation_count": 2000,
+    "lag": 2,
+    "raw_config_sha256": "a6a5b2acb609d1b26bcd6e48200dff514b83479c7b07fe2dafd7e5f42c1fb0dc",
+    "raw_log_sha256": "88be0eb9a85cedc5824426f339dbb21b9260aedec8b06392833b17ccbe66b25a",
+    "raw_error": "FloatingPointError: A candidate has zero terminal probability",
+    "raw_source_seal": "f57acecd91ccc32bf4550d6220b97d76d3b7027b232a859a99b9cc8c3a829fb6",
+    "original_accelerator": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "torch": "2.11.0+cu130",
+      "cuda": "13.0",
+      "versions": {
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "pyarrow": "23.0.1",
+        "xgboost": "3.4.1",
+        "catboost": "1.2.10"
+      }
+    }
+  },
+  "airbnb/seq_ft": {
+    "old_index": 6,
+    "target_phase": 0,
+    "target_cycle": 1,
+    "target_direction": "day0_forward",
+    "config": {
+      "width": 96,
+      "hidden": 176,
+      "layers": 4,
+      "heads": 4,
+      "dropout": 0.0,
+      "sigma": 0.25,
+      "cycles": 10,
+      "steps": 5000,
+      "seq_warmup": 500,
+      "batch": 256,
+      "block": 256,
+      "checkpoint_cycles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "day0": {
+        "width": 64,
+        "hidden": 128,
+        "layers": 2,
+        "cycles": 10,
+        "steps": 1000,
+        "batch": 128
+      },
+      "cuda_amp": false
+    },
+    "generation_count": 2000,
+    "lag": 2,
+    "raw_config_sha256": "25ee53343cf57d933ee488956fa7b815312ceb2af90570a1fd7e5bbca4b4fa84",
+    "raw_log_sha256": "2a7db35822ba0cbee80a9fdf0f9cffcaf628c97d548bdc6d63065be38519fad3",
+    "raw_error": "FloatingPointError: A candidate has zero terminal probability",
+    "raw_source_seal": "f57acecd91ccc32bf4550d6220b97d76d3b7027b232a859a99b9cc8c3a829fb6",
+    "original_accelerator": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "torch": "2.11.0+cu130",
+      "cuda": "13.0",
+      "versions": {
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "pyarrow": "23.0.1",
+        "xgboost": "3.4.1",
+        "catboost": "1.2.10"
+      }
+    }
+  }
+}

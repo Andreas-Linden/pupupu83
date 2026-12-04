@@ -1,0 +1,244 @@
+{
+  "prior_request": "NIER_papers/recoupling_comparison_20261201/github_kaggle_sessions_20261203/disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/training/diabetes/seed0/exact_step_matched/REQUEST.json",
+  "prior_request_sha256": "43a82954ef271697b2f2772e36d91f0a9a01188d8f7b7bb93253d18227d0d82c",
+  "prior_runtime": {
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "machine": "x86_64",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "python": "3.13.16",
+    "sklearn": "1.6.1",
+    "torch": "2.11.0+cu130"
+  },
+  "prior_config": {
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-08,
+    "alpha": 1.0,
+    "assignment_mode": "nier",
+    "batch_size": 1024,
+    "categorical_embedding_max_dim": 64,
+    "categorical_embedding_min_dim": 16,
+    "cycles": 10,
+    "depth": 6,
+    "device": "cuda",
+    "dropout": 0.0,
+    "full_objective_diagnostic_every_steps": 250,
+    "generation_seed_offset": 1000003,
+    "gradient_clip_norm": 1.0,
+    "intervals_per_step": 8,
+    "learning_rate": 0.0003,
+    "loss_log_every_steps": 100,
+    "matching_seed": 0,
+    "max_projector_workspace_gib": 8.0,
+    "n_generate": null,
+    "projection_block_size": 4096,
+    "recoupling_cost_mode": "normalized_endpoint_kl_sinkhorn_plan",
+    "recoupling_proposal_weight": 0.0,
+    "reference_probability_floor": 1e-12,
+    "seed": 0,
+    "sigma": 0.1,
+    "sinkhorn_iterations": 1000,
+    "sinkhorn_regularization": 0.1,
+    "sinkhorn_tolerance": 1e-09,
+    "steps_per_direction": 2500,
+    "time_embedding_dim": 64,
+    "transitions": 16,
+    "transitions_per_step": 4,
+    "weight_decay": 0.0001,
+    "width": 144
+  },
+  "prior_architecture": {
+    "d_model": 144,
+    "depth": 6,
+    "ffn_width": 576,
+    "heads": 4
+  },
+  "prior_decoder_fitted_state_sha256": "1d096c29cb5082814b8061ac81bafb993500916aeb729c1126faeef2f0bc1c7b",
+  "prior_oom_logs": {
+    "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/logs/3-diabetes-static_ft-exact_step_matched.log": {
+      "sha256": "16f27a4d095d9a528cc45700cac60f4e30e91834b6c97945fc881fd98e79c0ba",
+      "error": "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.85 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.24 GiB is free. Including non-PyTorch memory, this process has 13.32 GiB memory in use."
+    },
+    "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/logs/2-diabetes-static_ft-historical.log": {
+      "sha256": "16f27a4d095d9a528cc45700cac60f4e30e91834b6c97945fc881fd98e79c0ba",
+      "error": "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.85 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.24 GiB is free. Including non-PyTorch memory, this process has 13.32 GiB memory in use."
+    }
+  },
+  "session_queues": {
+    "disb-seed0-kaggle-session-01/extracted/disb_dual_t4_seed0/QUEUE_STATUS.json": {
+      "sha256": "ace63bc832271976704edb8c34cfee7b75686abd0c33561d5b3a15af20483ac2",
+      "paper1": {
+        "0-news-static_ft-historical": "complete",
+        "1-news-static_ft-exact_step_matched": "partial_deadline",
+        "2-diabetes-static_ft-historical": "pending",
+        "3-diabetes-static_ft-exact_step_matched": "pending",
+        "4-beijing-static_ft-historical": "pending",
+        "5-beijing-static_ft-exact_step_matched": "pending",
+        "6-adult-static_ft-historical": "pending",
+        "7-adult-static_ft-exact_step_matched": "pending",
+        "8-default-static_ft-historical": "pending",
+        "9-default-static_ft-exact_step_matched": "pending",
+        "10-magic-static_ft-historical": "pending",
+        "11-magic-static_ft-exact_step_matched": "pending",
+        "12-shoppers-static_ft-historical": "pending",
+        "13-shoppers-static_ft-exact_step_matched": "pending"
+      }
+    },
+    "disb-seed0-kaggle-session-02/extracted/disb_dual_t4_seed0/QUEUE_STATUS.json": {
+      "sha256": "0449cee21c93532fe170b29dd47ec1c7521484b3093862c18857695bfbc071c1",
+      "paper1": {
+        "0-news-static_ft-historical": "complete",
+        "1-news-static_ft-exact_step_matched": "complete",
+        "2-diabetes-static_ft-historical": "failed_or_incomplete",
+        "3-diabetes-static_ft-exact_step_matched": "failed_or_incomplete",
+        "4-beijing-static_ft-historical": "complete",
+        "5-beijing-static_ft-exact_step_matched": "partial_deadline",
+        "6-adult-static_ft-historical": "pending",
+        "7-adult-static_ft-exact_step_matched": "pending",
+        "8-default-static_ft-historical": "pending",
+        "9-default-static_ft-exact_step_matched": "pending",
+        "10-magic-static_ft-historical": "pending",
+        "11-magic-static_ft-exact_step_matched": "pending",
+        "12-shoppers-static_ft-historical": "pending",
+        "13-shoppers-static_ft-exact_step_matched": "pending"
+      }
+    },
+    "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/QUEUE_STATUS.json": {
+      "sha256": "38b798c21be6cacb9ee01fb0a3161bf7db399d4e51b9b4ffeaf8a072d5aa5c84",
+      "paper1": {
+        "0-news-static_ft-historical": "complete",
+        "1-news-static_ft-exact_step_matched": "complete",
+        "2-diabetes-static_ft-historical": "failed_or_incomplete",
+        "3-diabetes-static_ft-exact_step_matched": "failed_or_incomplete",
+        "4-beijing-static_ft-historical": "complete",
+        "5-beijing-static_ft-exact_step_matched": "complete",
+        "6-adult-static_ft-historical": "complete",
+        "7-adult-static_ft-exact_step_matched": "complete",
+        "8-default-static_ft-historical": "partial_deadline",
+        "9-default-static_ft-exact_step_matched": "pending",
+        "10-magic-static_ft-historical": "pending",
+        "11-magic-static_ft-exact_step_matched": "pending",
+        "12-shoppers-static_ft-historical": "pending",
+        "13-shoppers-static_ft-exact_step_matched": "pending"
+      }
+    }
+  },
+  "ctmc_validation": {
+    "cards": [
+      1,
+      4,
+      670,
+      695,
+      716
+    ],
+    "parity_trials": [
+      {
+        "loss_abs": 0.0,
+        "max_logit_gradient_abs": 4.0512531995773315e-08
+      },
+      {
+        "loss_abs": 7.450580596923828e-09,
+        "max_logit_gradient_abs": 1.6007106751203537e-10
+      },
+      {
+        "loss_abs": 0.0,
+        "max_logit_gradient_abs": 0.0
+      }
+    ],
+    "small_batch": 16,
+    "stress_batch": 1024,
+    "stress_loss": 0.7902166247367859,
+    "large_dense_kernel_calls": 0,
+    "sample_and_rng_bitwise_equal": true
+  },
+  "cpu_fixture": {
+    "complete": {
+      "actual_updates_by_direction": {
+        "backward": 2,
+        "forward": 2
+      },
+      "decoded_banks": {
+        "1": "44c66066a3f5b909c1446abc840c821e972c94985f6016562db7a693bf315d4b"
+      },
+      "fixture_only": true,
+      "last_cycle": 1,
+      "optimizer_updates": 4,
+      "recoupling_law": "support_smoothed_exact_step",
+      "request_sha256": "822a29e45b8511992ce28173f25f6de0aefcf3991f36b59b331032a1489e45d3",
+      "smoothing_epsilon": 0.001
+    },
+    "request_sha256": "822a29e45b8511992ce28173f25f6de0aefcf3991f36b59b331032a1489e45d3",
+    "decoder_matches_failed_kaggle_request": true,
+    "optimizer_batch": 4,
+    "train_rows_for_codec": 61059,
+    "train_rows_for_fixture": 32,
+    "projection_block": 16
+  },
+  "cpu_probe": {
+    "expected_train_rows": 32,
+    "fixture_only": true,
+    "forward_fit_budget_before_projection": 2,
+    "milestones": {
+      "forward_optimizer_ema_update_1": {
+        "memory": {
+          "device": "cpu_fixture"
+        },
+        "progress": {
+          "block_index": 0,
+          "direction": "forward",
+          "direction_updates": 1,
+          "loss": 3.128936290740967,
+          "lr": 1.4999999999999998e-06,
+          "step": 1
+        }
+      },
+      "forward_optimizer_ema_update_2": {
+        "memory": {
+          "device": "cpu_fixture"
+        },
+        "progress": {
+          "block_index": 1,
+          "direction": "forward",
+          "direction_updates": 2,
+          "loss": 4.20402193069458,
+          "lr": 2.9999999999999997e-06,
+          "step": 2
+        }
+      },
+      "forward_projection": {
+        "blocks": [
+          16,
+          16
+        ],
+        "memory": {
+          "device": "cpu_fixture"
+        },
+        "rows": 32
+      }
+    },
+    "optimizer_batch": 4,
+    "projection_block_size": 16,
+    "status": "passed"
+  },
+  "unchanged_smoothed_law_sha256": "e4183d3d46b095fbde9be29c0c4fbbf8b14bd9c4159561e366426dd4f9ab3905",
+  "kaggle_runtime_files": {
+    "architecture.py": "1f9bb5008ef5900c5e846310b776842571908a751e32d48390a5f576ebf1ef9e",
+    "ctmc_rows.py": "96c64bef3e2a8da459f9e209d7ed8c00e9be845a8c33d77877808792c389fb51",
+    "health_probe.py": "aeb9907baa77c8ede13f99111376f629cbd6a6f30f848a08749f624a0a2e6d75",
+    "historical_observation.py": "d3676e45f99adee4a44731015ab4e2481b62a07a02ad14b2b52fc6dad911e97b",
+    "launch.py": "84cb28929e350d229e68b0b88bbf705049e76d806f6cbcf5045894b3d2c1c211",
+    "prepare.py": "f1d1949692c21c3274abdd7a6d2afaee2c33e691be25dae84d82d3503a257789",
+    "smooth_step.py": "e4183d3d46b095fbde9be29c0c4fbbf8b14bd9c4159561e366426dd4f9ab3905",
+    "validate_ctmc.py": "c9ed73ca7d5db50f4bebb4b09b86458aaf1b906ae41a24e23609b2d0961f4ec1"
+  },
+  "matched_to_prior": [
+    "all full config fields",
+    "paper_options",
+    "input_files",
+    "architecture",
+    "TRAIN-fitted decoder hash"
+  ],
+  "limits": "No CUDA run or production loss/quality claim. Small-batch dense parity on CPU and isolated production-size teacher stress; actual T4 memory checked by manual GPU probe."
+}

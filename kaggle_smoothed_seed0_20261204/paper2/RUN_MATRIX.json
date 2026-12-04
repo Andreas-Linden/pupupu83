@@ -1,0 +1,93 @@
+{
+  "seed": 0,
+  "sessions": [
+    {
+      "dataset": "airbnb",
+      "model": "window_axial",
+      "window": 50,
+      "width": 96,
+      "ffn": 360,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": null,
+      "parameters_per_main_network": 894602,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "laws": [
+        "support_smoothed_exact_step"
+      ],
+      "fresh_day0": false
+    },
+    {
+      "dataset": "airbnb",
+      "model": "seq_ft",
+      "window": 50,
+      "width": 96,
+      "ffn": 176,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": 2,
+      "parameters_per_main_network": 891530,
+      "main_optimizer_updates": 50000,
+      "batch": 256,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "laws": [
+        "support_smoothed_exact_step"
+      ],
+      "fresh_day0": true
+    },
+    {
+      "dataset": "metro_w24",
+      "model": "window_axial",
+      "window": 24,
+      "width": 96,
+      "ffn": 360,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": null,
+      "parameters_per_main_network": 870968,
+      "main_optimizer_updates": 50000,
+      "batch": 64,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 2500,
+      "laws": [
+        "support_smoothed_exact_step"
+      ],
+      "fresh_day0": false
+    },
+    {
+      "dataset": "metro_w24",
+      "model": "seq_ft",
+      "window": 24,
+      "width": 96,
+      "ffn": 176,
+      "layers": 4,
+      "heads": 4,
+      "proposed_lag": 4,
+      "parameters_per_main_network": 870584,
+      "main_optimizer_updates": 50000,
+      "batch": 256,
+      "block_cap": 256,
+      "ema_decay": 0.999,
+      "native_runner": false,
+      "cycles": 10,
+      "updates_per_cycle_per_direction": 5000,
+      "laws": [
+        "support_smoothed_exact_step"
+      ],
+      "fresh_day0": true
+    }
+  ]
+}

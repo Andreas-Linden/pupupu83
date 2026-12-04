@@ -1,0 +1,33 @@
+{
+  "scope": "constructed CPU diagnostic, no trained weights",
+  "raw": "zero terminal probability",
+  "smoothed": "pass",
+  "n": 256,
+  "window": 50,
+  "heads": [
+    3
+  ],
+  "epsilon": 0.001,
+  "selected_raw_zero_pairs": 1104384,
+  "zero_cost_per_observed_category": 8.006367567650246,
+  "runtime_summary": {
+    "complete": true,
+    "nontrivial_blocks": 1,
+    "selected_raw_zeros": 1104384,
+    "selected_categorical_terms": 3276800,
+    "max_relative_marginal_residual": 3.907985046680551e-14,
+    "min_selected_q": 0.0003333333333333333,
+    "fixed_singleton_blocks": 0
+  },
+  "iterations": 6,
+  "max_absolute_cost_error_nats": 1.1937117960769683e-12,
+  "max_relative_row_marginal_error": 3.907985046680551e-14,
+  "max_relative_column_marginal_error": 1.5543122344752192e-15,
+  "sha256": {
+    "temporal_law.py": "9ee5afa01682f89ca585cbf214c9730d5ffc3e5c1d9f26ab870cee3d00be0e7e",
+    "recoupling_numerics.py": "849f89ae5ba06a449d215ce68b03947eccd8bd8b55fba4a35e647b5ff35e9ac4",
+    "terminal_cost.py": "b54a6c035d2209bda2a029f139f56cfff533f4359ed5778cd102345923a2c4b9",
+    "sinkhorn.py": "ee62b50ac985e221c3410f7a0752fb00a944cb0d1275ee975bcd7b373ef29faf",
+    "challenge_terminal.py": "613e41fbfb404c985490e96f05ac90085417f3f50bb529bc0d700883edb7b995"
+  }
+}

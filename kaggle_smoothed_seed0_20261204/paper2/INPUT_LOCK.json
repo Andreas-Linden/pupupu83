@@ -1,0 +1,48 @@
+{
+  "draft_sha256": "d08bcf1a845980b175466e718b51f85f00a98d660b51b06d5580b2738a0180ce",
+  "overlay": {
+    "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/seed0_all_t4/CAMPAIGN_MATRIX.json": {
+      "original": null,
+      "updated": "e704c2c2324170d22a93e78998b5c4b16ac45ecb70ff9ad4ef80bf2d3193a646"
+    },
+    "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/seed0_all_t4/decoder_evidence.py": {
+      "original": null,
+      "updated": "9a23f4bf72ebe3eeebe6c29aa3ac848866be37d36cdb0b1c889fccc9790e8829"
+    },
+    "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/seed0_all_t4/queue_seed0.py": {
+      "original": "bd322a24805a1a6f8e982088d2a4f9f4d9dcdde8e45686a1fbb523b3ab2a75b7",
+      "updated": "f8c304ca3edd3681b1a02653d7cb62b5898e502aec8cb0e2ccc086532167bf3c"
+    },
+    "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/seed0_all_t4/run_portable_pair.py": {
+      "original": null,
+      "updated": "f577a5c973a65c849af66da6a2e2cd7e743644b3f22e4c57986e9490ca2fdf4f"
+    },
+    "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/seed0_all_t4/score_cycle.py": {
+      "original": "fa17f86c0a47940d60c929f91adfdb1df61c2688e9dedc3c1d621b08647b764b",
+      "updated": "e9a32510da45148b2a3185f2789eb5911a5e119443213172060e7cd6ba5133e7"
+    },
+    "NIER_papers/02_time_series/benchmarks_and_ablations_paper2/pillar3_tabular_ts/benchmark_fixes_20261129/notebook/seed0_all_t4/train_portable_cycles.py": {
+      "original": "b0944f25b7832dbad9617c70b1f6b240fdea19cb7a18772610561cd0effc9b47",
+      "updated": "20dbb35387b0c83d20019a8d3e069cd211794c9bb2891885827385c3803eec97"
+    },
+    "NIER_papers/02_time_series/disb-temporal/disb_temporal/core/terminal_cost.py": {
+      "original": null,
+      "updated": "b54a6c035d2209bda2a029f139f56cfff533f4359ed5778cd102345923a2c4b9"
+    },
+    "NIER_papers/02_time_series/disb-temporal/disb_temporal/engine/sampler.py": {
+      "original": "5f05f6f5b88c70cdac4b69b8555c815f0c778f101690a3dacb7234459a2bb1e3",
+      "updated": "6080ab0a3a4fd93b327fa226ec0ff5751e230b3177847b1deb0156cf62fdf013"
+    },
+    "NIER_papers/02_time_series/disb-temporal/disb_temporal/engine/train_axial.py": {
+      "original": "66bf3c1397fb89bec6a10d20851f079f03ba93d04422a96ec2ddbf89de32e8a7",
+      "updated": "7d2fff57e845d6a81b7add3a33f212522d09312ec962a555083a9077d746de7d"
+    }
+  },
+  "portable": {
+    "archive_sha256": "453247f836c47f1b8c6977da9df5061ec754fd9c25dce8a108c92b20ed21e8cc",
+    "manifest_sha256": "b83148cccfef95d026095180e5c480655c21b483537e3595be51abb5029b1144"
+  },
+  "prepared_manifests": {
+    "portable": "b3d0171ed15acbb926da4b8a0976eeed800bb52354dcf2b00e51a46dc7e52f5e"
+  }
+}

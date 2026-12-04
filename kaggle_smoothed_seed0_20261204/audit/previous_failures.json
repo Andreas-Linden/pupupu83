@@ -1,0 +1,177 @@
+{
+  "reference_root": "NIER_papers/recoupling_comparison_20261201/github_kaggle_sessions_20261203",
+  "governing_draft_sha256": "d08bcf1a845980b175466e718b51f85f00a98d660b51b06d5580b2738a0180ce",
+  "jobs": [
+    {
+      "dataset": "news",
+      "model": "static_ft",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "complete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/status/1-news-static_ft-exact_step_matched.json",
+      "status_sha256": "7f8f25efb7903ad29fcd67eb26f4e01cb8f8a5dc26b8b561aa10a5398f0adbff",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/logs/1-news-static_ft-exact_step_matched.log",
+      "log_sha256": "91688a10067fc0dd7ab2c0f09e1982927dc601e91d94015dfbf271c22db085bf"
+    },
+    {
+      "dataset": "diabetes",
+      "model": "static_ft",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "failed_or_incomplete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/status/3-diabetes-static_ft-exact_step_matched.json",
+      "status_sha256": "3b26fd99f827f8bcecc92de23bcbdacf74a9d207266acc5a8d248223dafc5e3d",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/logs/3-diabetes-static_ft-exact_step_matched.log",
+      "log_sha256": "16f27a4d095d9a528cc45700cac60f4e30e91834b6c97945fc881fd98e79c0ba",
+      "failure_class": "teacher_loss_cuda_oom",
+      "committed_phases_before_failure": 0,
+      "completed_updates_before_failing_phase": 0,
+      "failure_stage": "fit before first refresh",
+      "attempts": [
+        {
+          "source": "disb-seed0-kaggle-session-02/assets/DISB_Kaggle_resume01_execution_log.json",
+          "sha256": "7427b5362801be450ad6108bd92116c57ffc9d35fada7e2758ebb0c41388ea0c",
+          "job_start_s": 22313.211641541,
+          "failure_marker_s": 22329.068169798,
+          "elapsed_s": 15.856528
+        }
+      ]
+    },
+    {
+      "dataset": "beijing",
+      "model": "static_ft",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "complete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/status/5-beijing-static_ft-exact_step_matched.json",
+      "status_sha256": "0e338261ea4efcae9a3e4004c536948143282621215905cc05bc00ba33c55538",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/logs/5-beijing-static_ft-exact_step_matched.log",
+      "log_sha256": "4694407186e1b306eade7bae01f6d9b00e277fc1e84761a94d6adc8bd0ac4d94"
+    },
+    {
+      "dataset": "adult",
+      "model": "static_ft",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "complete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/status/7-adult-static_ft-exact_step_matched.json",
+      "status_sha256": "7713a2f1d73a1c0ece82847f59bd94c6cdc95170f8aef1f322450c520ca07268",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper1/logs/7-adult-static_ft-exact_step_matched.log",
+      "log_sha256": "a631a85675f96b2328aeb8d988564b944a70d1daa20c5e78d5d94b48b22ccfd6"
+    },
+    {
+      "dataset": "rossmann_w61",
+      "model": "window_axial",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "complete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/status/1-rossmann_w61-window_axial-exact_step_matched.json",
+      "status_sha256": "527ffe3c332df8e0342dc0b9a41ccdeace86037fc7b1b59db0e743b24f65ae02",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/logs/1-rossmann_w61-window_axial-exact_step_matched.log",
+      "log_sha256": "f51d65192914d6b044e35ed95eadce144296e913bb5f80845c742091d8b94957"
+    },
+    {
+      "dataset": "metro_w24",
+      "model": "seq_ft",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "failed_or_incomplete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/status/10-metro_w24-seq_ft-exact_step_matched.json",
+      "status_sha256": "a83b172a32e5cf3765486416f11de079d0150aed8fa28f1b19e8119321015f22",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/logs/10-metro_w24-seq_ft-exact_step_matched.log",
+      "log_sha256": "a367e9ad8a2e8ef79ccfee82c421ce7dfb434773315b31fbb4a3ec6713a8a7f1",
+      "failure_class": "raw_terminal_probability_zero",
+      "committed_phases_before_failure": 4,
+      "completed_updates_before_failing_phase": 4000,
+      "failure_stage": "day0 forward refresh cycle 3",
+      "attempts": [
+        {
+          "source": "disb-seed0-kaggle-session-03/assets/DISB_Kaggle_resume02_execution_log.json",
+          "sha256": "5531488acb4325ef28d2f6010c728210032d01778ebdd18104737ffb81365e5c",
+          "job_start_s": 2692.050296506,
+          "failure_marker_s": 3386.634240814,
+          "elapsed_s": 694.583944
+        }
+      ]
+    },
+    {
+      "dataset": "airbnb",
+      "model": "window_axial",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "failed_or_incomplete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/status/4-airbnb-window_axial-exact_step_matched.json",
+      "status_sha256": "4623f044bb07a8ced57f7063b01f2c1fce4f5afe9ab9beb1f89c9eda618870b4",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/logs/4-airbnb-window_axial-exact_step_matched.log",
+      "log_sha256": "88be0eb9a85cedc5824426f339dbb21b9260aedec8b06392833b17ccbe66b25a",
+      "failure_class": "raw_terminal_probability_zero",
+      "committed_phases_before_failure": 0,
+      "completed_updates_before_failing_phase": 0,
+      "failure_stage": "forward refresh cycle 1",
+      "attempts": [
+        {
+          "source": "disb-seed0-kaggle-session-01/assets/DISB_Kaggle_v2_execution_log.json",
+          "sha256": "90f9c6e82e178d5eb76505ebdbcd3eada94b5e99b18f7abb3b79a515eec46669",
+          "job_start_s": 33239.996465479,
+          "failure_marker_s": 33621.322416427,
+          "elapsed_s": 381.325951
+        },
+        {
+          "source": "disb-seed0-kaggle-session-02/assets/DISB_Kaggle_resume01_execution_log.json",
+          "sha256": "7427b5362801be450ad6108bd92116c57ffc9d35fada7e2758ebb0c41388ea0c",
+          "job_start_s": 489.223862041,
+          "failure_marker_s": 871.872721837,
+          "elapsed_s": 382.64886
+        }
+      ]
+    },
+    {
+      "dataset": "airbnb",
+      "model": "seq_ft",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "failed_or_incomplete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/status/6-airbnb-seq_ft-exact_step_matched.json",
+      "status_sha256": "a491ffd2b4ace2f9d08691fc3e39717282095eabebc1cb0028bbe2a78f8e6adc",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/logs/6-airbnb-seq_ft-exact_step_matched.log",
+      "log_sha256": "2a7db35822ba0cbee80a9fdf0f9cffcaf628c97d548bdc6d63065be38519fad3",
+      "failure_class": "raw_terminal_probability_zero",
+      "committed_phases_before_failure": 0,
+      "completed_updates_before_failing_phase": 0,
+      "failure_stage": "day0 forward refresh cycle 1",
+      "attempts": [
+        {
+          "source": "disb-seed0-kaggle-session-02/assets/DISB_Kaggle_resume01_execution_log.json",
+          "sha256": "7427b5362801be450ad6108bd92116c57ffc9d35fada7e2758ebb0c41388ea0c",
+          "job_start_s": 14465.872214521,
+          "failure_marker_s": 14562.620031829,
+          "elapsed_s": 96.747817
+        }
+      ]
+    },
+    {
+      "dataset": "metro_w24",
+      "model": "window_axial",
+      "seed": 0,
+      "law": "exact_step_matched",
+      "state": "failed_or_incomplete",
+      "status": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/status/8-metro_w24-window_axial-exact_step_matched.json",
+      "status_sha256": "2cc355591c042f103aed957eab17b9233b49edf10a64f0b35b399b6171912d2e",
+      "log": "disb-seed0-kaggle-session-03/extracted/disb_dual_t4_seed0/paper2/logs/8-metro_w24-window_axial-exact_step_matched.log",
+      "log_sha256": "6b7fa6309668d5f1bf4d358f6e99404dc824484461ca6d88ab43ab1693e1d412",
+      "failure_class": "raw_terminal_probability_zero",
+      "committed_phases_before_failure": 0,
+      "completed_updates_before_failing_phase": 0,
+      "failure_stage": "forward refresh cycle 1",
+      "attempts": [
+        {
+          "source": "disb-seed0-kaggle-session-02/assets/DISB_Kaggle_resume01_execution_log.json",
+          "sha256": "7427b5362801be450ad6108bd92116c57ffc9d35fada7e2758ebb0c41388ea0c",
+          "job_start_s": 30767.635086857,
+          "failure_marker_s": 31109.795961561,
+          "elapsed_s": 342.160875
+        }
+      ]
+    }
+  ]
+}

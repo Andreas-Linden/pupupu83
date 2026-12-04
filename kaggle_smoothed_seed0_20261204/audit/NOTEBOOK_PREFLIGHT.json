@@ -1,0 +1,17 @@
+{
+  "notebook_sha256": "d35142b30a4462a8e9c830cf8aba160e7ecf9c6c77f41a533b7c44328045140b",
+  "embedded_source_sha256": "70c28a9a9f976f56d74a2bddacefbde5ef0e72d16a5c34119b3846e7bc9021ef",
+  "mode": "verify",
+  "input_delivery": "Earlier dual-T4 private mount, both original base64 files",
+  "paper1_workspace_manifest_sha256": "23a95a4f20c834d77c10665941291a281caff62bdd709c50e550382cc380fc66",
+  "paper2_workspace_manifest_sha256": "b3d0171ed15acbb926da4b8a0976eeed800bb52354dcf2b00e51a46dc7e52f5e",
+  "selected_jobs": [
+    "diabetes_static",
+    "airbnb_axial",
+    "metro_seq",
+    "metro_axial",
+    "airbnb_seq"
+  ],
+  "result": "Verified input bytes and launch commands for diabetes_static, airbnb_axial, metro_seq, metro_axial, airbnb_seq",
+  "gpu_training_launched": false
+}
